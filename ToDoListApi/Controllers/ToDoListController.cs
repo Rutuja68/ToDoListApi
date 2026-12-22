@@ -79,7 +79,7 @@ namespace ToDoListApi.Controllers
             _context.TodoLists.Remove(Todolist);
             _context.SaveChanges();
 
-            return Ok("ToDoList Deleted successfully!");
+            return Ok("ToDoList Remove!");
         }
     }
 }
